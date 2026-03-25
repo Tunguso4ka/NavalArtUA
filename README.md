@@ -1,3 +1,5 @@
 # Ukrainian Localization for NavalArt
 
-Feel free to contribute
+Завжди буду рада вашей допомозі.
+
+![Flag of the Fleet of Ukraine](Flags/Українська.png)
